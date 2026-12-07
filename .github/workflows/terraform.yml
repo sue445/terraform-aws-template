@@ -39,7 +39,7 @@ jobs:
           fetch-depth: 100
 
       - name: Configure AWS Credentials
-        uses: aws-actions/configure-aws-credentials@v6.3.0
+        uses: aws-actions/configure-aws-credentials@v6.3.1
         with:
           role-to-assume: ${{ env.GITHUB_OIDC_PROVIDER_ROLE }}
           aws-region: ${{ env.AWS_REGION }}
